@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let name = ("ragul");
+
+        function localscope(){
+            let name2 = ("localscope");
+            console.log(name2);
+            console.log(name);
+        }
+        localscope();
+        let scope = ("global scope");
+        console.log(scope);
+        console.log(name);
+    </script>
+</body>
+</html>
